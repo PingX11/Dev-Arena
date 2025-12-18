@@ -1,4 +1,4 @@
-# CodeByte
+# Dev-Arena
 Our web app project offers dynamic challenges, AI hints, progress tracking, competitive leagues, and a collaborative community in a responsive environment.
 
 CodeByte is a coding languages learning platform that offers users a structured progression of coding challenges to enhance their learning experience. It enables participation in technical leagues, earning badges, and customizing avatars via APIs, all within an intuitive and seamless interface.
